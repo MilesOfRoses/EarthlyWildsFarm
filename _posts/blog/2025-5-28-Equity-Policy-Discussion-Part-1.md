@@ -223,7 +223,7 @@ permalink: /archives/equity-policy-discussion-Part-1
 
 
 		<li>
-			Jessie: I don’t think the 4 hours are patronizing, but *some* people do think that. Are we being too patronizing by offering this? What is the line to draw there? I’d listen to BIPOC members on whether or not this is patronizing.
+			Jessie: "some people" think the 4 hours are patronizing. Are we being too patronizing by offering this? What is the line to draw there?
 		</li>
 
 
